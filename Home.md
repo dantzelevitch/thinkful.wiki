@@ -2,6 +2,7 @@
 https://docs.scipy.org/doc/numpy/reference/routines.random.html#distributions
 
 **Statistics Theory**
+
 Bayes Rule
 
 Prob (Infected given Positive) =  Prob (Positive given Infected) (Prob Infected) / Prob Positive
