@@ -10,12 +10,12 @@ print(ttest_ind(sample1, pop1, equal_var=False))
 
 
 **Clean Data**
-# Split the place of birth on commas
+Split the place of birth on commas
 locations = artists.placeOfBirth.str.split(',', 1).tolist()
 locations = [x for x in locations if str(x) != 'nan']
 countries = []
 
-# Process countries and clean up text
+Process countries and clean up text
 for entry in locations:
     c = entry[-1]
     c = c.strip()
@@ -23,7 +23,7 @@ for entry in locations:
 countries = pd.DataFrame(countries, columns=['country'])
 
 **Create an OTHER Bucket**
-# Create numeric counts
+Create numeric counts
 cntry_counts = pd.DataFrame(countries.country.value_counts())
 other = int(cntry_counts[10:].sum())
 cntry_counts = cntry_counts[:10]
