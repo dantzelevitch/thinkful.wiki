@@ -1,0 +1,31 @@
+Dataframe.describe()
+Tooltip  shift-tab  
+Where conditions.  Movies[movies.a==x) & (movies.b==y)].   Pipe is or
+Movies[movies.genre.isin(‘drama’, ‘action)]
+
+**Random Sample**
+pop1 = np.random.<distribution>(<args>)
+Sample1 = np.random.choice(pop1, <size>, replace=True)
+print(ttest_ind(sample1, pop1, equal_var=False))
+
+
+**Clean Data**
+# Split the place of birth on commas
+locations = artists.placeOfBirth.str.split(',', 1).tolist()
+locations = [x for x in locations if str(x) != 'nan']
+countries = []
+
+# Process countries and clean up text
+for entry in locations:
+    c = entry[-1]
+    c = c.strip()
+    countries.append(c)
+countries = pd.DataFrame(countries, columns=['country'])
+
+**Create an OTHER Bucket**
+# Create numeric counts
+cntry_counts = pd.DataFrame(countries.country.value_counts())
+other = int(cntry_counts[10:].sum())
+cntry_counts = cntry_counts[:10]
+cntry_counts.loc[11] = other
+cntry_counts = cntry_counts.rename(index={11: 'Other'})
