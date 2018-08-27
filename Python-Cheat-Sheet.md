@@ -29,3 +29,9 @@ other = int(cntry_counts[10:].sum())
 cntry_counts = cntry_counts[:10]
 cntry_counts.loc[11] = other
 cntry_counts = cntry_counts.rename(index={11: 'Other'})
+
+
+**Plot with Sort**
+
+plt.plot(artists.yearOfBirth.value_counts().sort_index())
+plt.title('Artists Born by Year')
