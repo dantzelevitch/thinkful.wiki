@@ -41,3 +41,23 @@ cntry_counts = cntry_counts.rename(index={11: 'Other'})
 
 plt.plot(artists.yearOfBirth.value_counts().sort_index())
 plt.title('Artists Born by Year')
+
+
+** Concatenate all values in a series into a string.  And get number of word occurrences **
+
+keywords = pd.Series([''])
+mystring = ''
+measure_counts = performance['Measure Title'].value_counts()
+for key in measure_counts.index:       
+    mystring = mystring + ' ' + key
+
+#Clean a string
+mystring = mystring.replace(':','')
+mystring = mystring.replace('-','')
+mystring = mystring.replace('','')
+mystring = mystring.replace(')','')
+mystring = mystring.replace(',','')
+
+keywords = pd.Series(mystring.split())
+
+keywords.value_counts()
