@@ -2,6 +2,7 @@ Dataframe.describe()
 Tooltip  shift-tab  
 Where conditions.  Movies[movies.a==x) & (movies.b==y)].   Pipe is or
 Movies[movies.genre.isin(‘drama’, ‘action)]
+crashes.groupby(['year']).describe()
 
 **Random Sample**
 pop1 = np.random.<distribution>(<args>)
