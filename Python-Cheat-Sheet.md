@@ -1,8 +1,10 @@
+**Get Quick Summary Stats **
 Dataframe.describe()
-Tooltip  shift-tab  
 Where conditions.  Movies[movies.a==x) & (movies.b==y)].   Pipe is or
 Movies[movies.genre.isin(‘drama’, ‘action)]
 crashes.groupby(['year']).describe()
+crashes.month.value_counts().sort_values()
+
 
 **Random Sample**
 pop1 = np.random.<distribution>(<args>)
