@@ -5,6 +5,9 @@ Movies[movies.genre.isin(‘drama’, ‘action)]
 crashes.groupby(['year']).describe()
 crashes.month.value_counts().sort_values()
 
+**Pull Data for analysis in Excel**
+.to_frame().to_clipboard()
+
 
 **Random Sample**
 pop1 = np.random.<distribution>(<args>)
