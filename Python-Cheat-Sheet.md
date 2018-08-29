@@ -65,4 +65,9 @@ keywords.value_counts()
 
 
 **Rename Column DataFrame**
+
 scores_group.rename(columns={'Group PAC ID' : 'PAC ID'}, inplace=True)
+
+**Display more than 1 columns**
+
+scores_merged[['Measure Identifier','Measure Title']]
