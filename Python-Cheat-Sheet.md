@@ -14,6 +14,11 @@ pop1 = np.random.<distribution>(<args>)
 Sample1 = np.random.choice(pop1, <size>, replace=True)
 print(ttest_ind(sample1, pop1, equal_var=False))
 
+**Update Data via Where Condition **
+
+scores_merged.loc[scores_merged['Inverse Measure'] == 'Y' , 'Measure Performance Rate'] =  100 - scores_merged['Measure Performance Rate']
+
+
 
 **Clean Data**
 Split the place of birth on commas
