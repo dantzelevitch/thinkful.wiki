@@ -61,3 +61,8 @@ mystring = mystring.replace(',','')
 keywords = pd.Series(mystring.split())
 
 keywords.value_counts()
+
+
+
+**Rename Column DataFrame**
+scores_group.rename(columns={'Group PAC ID' : 'PAC ID'}, inplace=True)
