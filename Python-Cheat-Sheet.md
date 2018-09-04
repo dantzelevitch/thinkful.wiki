@@ -1,6 +1,6 @@
 **Get Quick Summary Stats **
 Dataframe.describe()
-Where conditions.  Movies[movies.a==x) & (movies.b==y)].   Pipe is or
+Where conditions.  Movies.loc[(movies.a==x) & (movies.b==y)].   Pipe is or
 Movies[movies.genre.isin(‘drama’, ‘action)]
 crashes.groupby(['year']).describe()
 crashes.month.value_counts().sort_values()
