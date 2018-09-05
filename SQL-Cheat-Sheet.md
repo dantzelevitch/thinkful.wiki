@@ -1,5 +1,8 @@
 WITH locations
-AS (SELECT
+
+AS 
+
+(SELECT
 		s.city city,
 		AVG(s.lat) lat,
 		AVG(s.long) long,
