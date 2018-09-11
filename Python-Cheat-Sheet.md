@@ -22,6 +22,12 @@ df1.groupby(['Year'])['Rating'].describe().sort_values(by='mean', ascending=Fals
 ** See data types **
 df.dtypes
 
+** Manipulate String **
+#Update a column of a df with first 4 characters.
+fedmw['DATE'] = fedmw['DATE'].str[:4]
+#Convert a string to an integer for an entire columns
+fedmw['Year'] = [int(row) for row in fedmw['DATE']]
+
 **Pull Data for analysis in Excel**
 .to_frame().to_clipboard()
 
