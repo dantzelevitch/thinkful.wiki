@@ -19,6 +19,8 @@ crashes['year'].value_counts().sort_values()
 
 df1.groupby(['Year'])['Rating'].describe().sort_values(by='mean', ascending=False)   #groups on Year and sorts
 
+** See data types **
+df.dtypes
 
 **Pull Data for analysis in Excel**
 .to_frame().to_clipboard()
