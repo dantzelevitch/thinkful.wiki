@@ -1,3 +1,6 @@
+** Data Manipulation Techniques in Pandas**
+https://www.analyticsvidhya.com/blog/2016/01/12-pandas-techniques-python-data-manipulation/
+
 **Imports**
 
 import plotly 
